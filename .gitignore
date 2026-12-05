@@ -1,0 +1,9 @@
+# The OSF release is downloaded separately (see README) and not redistributed.
+osfstorage-archive/
+stims/
+# Generated pipeline outputs
+*.mat
+*.nc
+*.log
+*.asv
+.DS_Store
